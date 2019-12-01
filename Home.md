@@ -1,7 +1,5 @@
 # OH! SECURE
-
-
-
+![](https://github.com/ohsecure/wiki/blob/master/O!S.png)
 ### Startup Tecnológica de Seguridad Informática en Codigo Abierto
 
 ## MISION 
