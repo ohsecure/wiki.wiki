@@ -4,12 +4,12 @@
 
 ## MISION 
 
-Ofrecer soluciones número uno de codigo abierto en Segruidad Informática 
+Ofrecer soluciones de Segruidad Informática en código abierto 
 
 ## VISION
 
-Contribuir a la Seguridad Informática en el mundo.
+Contribuir a la Seguridad Informática y al código abierto en el mundo.
 
 ## ESLOGAN
 
-"CONOCE LO QUE TE PROTEGE"
+"SEGURIDAD, CODIGO ABIERTO"
