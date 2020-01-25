@@ -13,3 +13,5 @@ Contribuir a la Seguridad Informática y al código abierto en el mundo.
 ## ESLOGAN
 
 "SEGURIDAD, CODIGO ABIERTO"
+
+BIENVENIDO AL EQUIPO
