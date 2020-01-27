@@ -5,7 +5,7 @@ Para sincronizar el correo en MacOSX se puede ocupar la aplicación de Apple Mai
 
 1. Abrimos Apple Mail > Mail > Cuentas
 
-![](CORREO%20OHSECURE/Grabacio%CC%81n%20de%20pantalla%202020-01-25%20a%20la(s)%2021.15.16.gif)
+![](CORREO%20OHSECURE/Grabacio%CC%81n%20de%20pantalla%202020-01-25%20a%20la(s)%2021.15.16.png)
 
 2. En el simbolo “+” > Cuenta de Correo , ingresaremos el correo y contraseña
 
@@ -92,6 +92,7 @@ Para android existe la aplicación de [Zoho Mail](https://play.google.com/store/
 2. Ingresaremos correo y contraseña
 ![](CORREO%20OHSECURE/Screenshot_20200126-211307.png)
 3. no es necesario ingresar los datos del servidor, después de aceptar la cuenta aparecerá en la aplicación.
+
 ![](CORREO%20OHSECURE/Screenshot_20200126-211322.png)
 
 
