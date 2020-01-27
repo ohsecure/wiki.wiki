@@ -5,7 +5,7 @@ Para sincronizar el correo en MacOSX se puede ocupar la aplicación de Apple Mai
 
 1. Abrimos Apple Mail > Mail > Cuentas
 
-![](CORREO%20OHSECURE/Grabacio%CC%81n%20de%20pantalla%202020-01-25%20a%20la(s)%2021.15.16.png)
+![](CORREO%20OHSECURE/Grabacio%CC%81n%20de%20pantalla%2020-01-25%20a%20la(s)%21.15.16.png)
 
 2. En el simbolo “+” > Cuenta de Correo , ingresaremos el correo y contraseña
 
