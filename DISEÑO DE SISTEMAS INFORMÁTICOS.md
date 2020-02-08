@@ -1,7 +1,7 @@
 # DISEÑO DE SISTEMAS INFORMÁTICOS
 #sistemas
 
-![](DISEN%CC%83O%20DE%20SISTEMAS%20INFORMA%CC%81TICOS/eftakher-alam-H0r6LB_9rz4-unsplash.jpg)
+![](DISENO%20DE%20SISTEMAS%20INFORMATICOS/eftakher-alam-H0r6LB_9rz4-unsplash.jpg)
 
 Photo by  [Eftakher Alam](https://unsplash.com/@easiblu?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)  on  [Unsplash](https://unsplash.com/s/photos/web-app?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) 
 
